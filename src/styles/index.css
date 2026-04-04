@@ -1,0 +1,179 @@
+/* 全局样式重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* AISN主题色彩 */
+:root {
+  --aisn-primary: #ff6b35;
+  --aisn-primary-light: #ff8a5b;
+  --aisn-primary-dark: #e55a2b;
+  --aisn-success: #10b981;
+  --aisn-success-light: #34d399;
+  --aisn-warning: #f59e0b;
+  --aisn-danger: #ef4444;
+  --aisn-info: #3b82f6;
+  
+  --aisn-text-primary: #1f2937;
+  --aisn-text-secondary: #6b7280;
+  --aisn-text-tertiary: #9ca3af;
+  
+  --aisn-bg-primary: #ffffff;
+  --aisn-bg-secondary: #f9fafb;
+  --aisn-bg-tertiary: #f3f4f6;
+  
+  --aisn-border-light: #e5e7eb;
+  --aisn-border-medium: #d1d5db;
+  
+  --aisn-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --aisn-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --aisn-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Element Plus主题定制 */
+.el-button--primary {
+  background-color: var(--aisn-primary);
+  border-color: var(--aisn-primary);
+}
+
+.el-button--primary:hover {
+  background-color: var(--aisn-primary-light);
+  border-color: var(--aisn-primary-light);
+}
+
+.el-button--primary:active {
+  background-color: var(--aisn-primary-dark);
+  border-color: var(--aisn-primary-dark);
+}
+
+.el-menu-item.is-active {
+  color: var(--aisn-primary) !important;
+}
+
+.el-menu-item:hover {
+  color: var(--aisn-primary) !important;
+}
+
+/* 通用工具类 */
+.text-primary {
+  color: var(--aisn-text-primary);
+}
+
+.text-secondary {
+  color: var(--aisn-text-secondary);
+}
+
+.text-tertiary {
+  color: var(--aisn-text-tertiary);
+}
+
+.bg-primary {
+  background-color: var(--aisn-bg-primary);
+}
+
+.bg-secondary {
+  background-color: var(--aisn-bg-secondary);
+}
+
+.shadow-sm {
+  box-shadow: var(--aisn-shadow-sm);
+}
+
+.shadow-md {
+  box-shadow: var(--aisn-shadow-md);
+}
+
+.shadow-lg {
+  box-shadow: var(--aisn-shadow-lg);
+}
+
+/* 布局相关 */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-start {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.flex-end {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .hidden-mobile {
+    display: none !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .hidden-desktop {
+    display: none !important;
+  }
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--aisn-bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--aisn-border-medium);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--aisn-text-tertiary);
+}
+
+/* 动画 */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.slide-enter-active,
+.slide-leave-active {
+  transition: transform 0.3s ease;
+}
+
+.slide-enter-from {
+  transform: translateX(-100%);
+}
+
+.slide-leave-to {
+  transform: translateX(100%);
+}
